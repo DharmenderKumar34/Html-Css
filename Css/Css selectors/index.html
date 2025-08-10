@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* element selecter */
+        div {
+            color: red;
+            background-color: green;
+        }
+
+        /* class selecter */
+        .red {
+            color: red;
+            background-color: yellow;
+        }
+
+        /* id selector */
+        #one {
+            color: aqua;
+            background-color: red;
+        }
+
+        /* child selector */
+        div>p {
+            color: yellow;
+            background-color: blue;
+        }
+
+        /* descendent selector */
+        div p{
+            color: white;
+            background-color: black;
+
+        }
+
+        /* universal selector */
+        * {
+            padding: 0%;
+            margin: 0%;
+        }
+        /* pseudo selector */
+        a:visited{
+            color: aqua;
+        }
+        a:link{
+            color: green;
+        }
+        a:active{
+            background-color: red;
+        }
+        a:hover{
+            background-color: yellow;
+        }
+        /* p:first-child{
+            background-color: aqua;
+        } */
+    </style>
+</head>
+
+<body>
+    <main class="one">
+        <p>i am first</p>
+        <p>i am second</p>
+    </main>
+    <h1 class="red">i am dk singh</h1>
+    <div>
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+    <div>
+        i am dharmneder kumar from bca
+    </div>
+    <h2 id="one">i am anida</h2>
+    <div>
+        <article>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </article>
+    </div>
+    <a target="_blank" href="https://www.google.com">Go to google</a>
+    <a target="_blank" href="https://www.facebook.com">Go to Facebook</a>
+</body>
+
+</html>

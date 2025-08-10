@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 350px;
+            padding: 20px;
+            background: white;
+            border-radius: 5px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .gender {
+            display: flex;
+            gap: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            /* width: 200px; */
+            /* Adjust width as needed */
+        }
+/* 
+        li {
+            display: flex;
+            justify-content: space-between;
+            /* Pushes text left & checkbox right */
+            /* align-items: center; */
+            /* Aligns items in the center */
+            /* padding: 5px 0;
+            border-bottom: 1px solid #ddd; */
+            /* Optional: Adds separator lines */
+         
+
+
+        */ .btn {
+            background-color: #28a745;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            margin-top: 15px;
+            border-radius: 4px;
+        }
+
+        .btn:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Student Registration</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label>Gender:</label>
+            <div class="gender">
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </div>
+
+            <label for="course">Select Course:</label>
+            <select id="course" name="course">
+                <option value="bca">BCA</option>
+                <option value="btech">B.Tech</option>
+                <option value="mca">MCA</option>
+                <option value="bsc">B.Sc</option>
+            </select>
+
+            <label>Hobbies:</label>
+            <div>
+                <ul>
+                    <li><label for="reading">Reading</label></li>
+                    <input type="checkbox" id="reading" name="hobby" value="Reading">
+
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li> <label for="sports">Sports</label></li>
+                    <input type="checkbox" id="sports" name="hobby" value="Sports">
+
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li> <label for="music">Music</label>
+                        <input type="checkbox" id="music" name="hobby" value="Music">
+                    </li>
+                </ul>
+            </div>
+            <!-- <ul>
+                <li>
+                    <label for="reading">Reading</label>
+                    <input type="checkbox" id="reading" name="hobby" value="Reading">
+                </li>
+                <li>
+                    <label for="sports">Sports</label>
+                    <input type="checkbox" id="sports" name="hobby" value="Sports">
+                </li>
+                <li>
+                    <label for="music">Music</label>
+                    <input type="checkbox" id="music" name="hobby" value="Music">
+                </li>
+            </ul> -->
+
+
+            <button type="submit" class="btn">Register</button>
+        </form>
+    </div>
+
+</body>
+
+</html>
